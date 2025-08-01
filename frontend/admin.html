@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="admin-body">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="sidebar-logo">Admin Panel</h2>
+    <nav class="sidebar-nav">
+      <a href="#dashboard" class="active">Dashboard</a>
+      <a href="#feedback">Feedback</a>
+      <a href="#surveys">Surveys</a>
+      <a href="#users">Users</a>
+      <a href="#settings">Settings</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Header -->
+    <header class="admin-header">
+      <h1>Welcome, Admin</h1>
+    </header>
+
+    <!-- Overview Cards -->
+    <section class="overview-cards">
+      <div class="card">
+        <h3>Total Feedback</h3>
+        <p>120</p>
+      </div>
+      <div class="card">
+        <h3>Total Surveys</h3>
+        <p>45</p>
+      </div>
+      <div class="card">
+        <h3>Registered Users</h3>
+        <p>300</p>
+      </div>
+    </section>
+
+    <!-- Charts -->
+    <section class="charts-section">
+      <h2>Feedback Overview</h2>
+      <canvas id="feedbackChart" width="400" height="200"></canvas>
+    </section>
+
+    <!-- Feedback Table -->
+    <section class="feedback-table-section" id="feedback">
+      <h2>Recent Feedback</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>User</th>
+            <th>Feedback</th>
+            <th>Status</th>
+            <th>Date</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>John Doe</td>
+            <td>Great service!</td>
+            <td>Reviewed</td>
+            <td>2025-07-22</td>
+            <td><button class="action-btn">View</button></td>
+          </tr>
+          <tr>
+            <td>Jane Smith</td>
+            <td>Could improve UI</td>
+            <td>Pending</td>
+            <td>2025-07-21</td>
+            <td><button class="action-btn">View</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Survey Management -->
+    <section class="survey-actions" id="surveys">
+      <h2>Manage Surveys</h2>
+      <button class="action-btn">Create New Survey</button>
+      <button class="action-btn">Edit Existing Surveys</button>
+    </section>
+  </main>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

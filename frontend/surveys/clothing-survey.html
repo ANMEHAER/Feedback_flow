@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clothing Survey</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="../index.html" class="logo">FeedbackSurvey</a>
+      <div class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="../feedback.html" class="active">Surveys</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="survey-form-container">
+    <h1>👕 Clothing Survey</h1>
+    <form id="clothingSurveyForm">
+      <label for="style">What clothing style do you prefer?</label>
+      <select id="style" name="style" required>
+        <option value="">--Select--</option>
+        <option value="casual">Casual</option>
+        <option value="formal">Formal</option>
+        <option value="streetwear">Streetwear</option>
+        <option value="ethnic">Ethnic</option>
+      </select>
+
+      <label for="color">What are your favorite colors for clothes?</label>
+      <input type="text" id="color" name="color" placeholder="e.g. Black, Blue, Red" required />
+
+      <label for="feedback">Additional Suggestions:</label>
+      <textarea id="feedback" name="feedback" rows="4" placeholder="Your thoughts..."></textarea>
+
+      <button type="submit" class="btn">Submit Survey</button>
+    </form>
+  </main>
+
+  <script src="../js/clothingSurvey.js"></script>
+</body>
+</html>

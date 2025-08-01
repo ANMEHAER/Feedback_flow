@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">FeedbackSurvey</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="feedback.html">Feedback</a>
+                <a href="product.html">Products</a>
+                <a href="admin.html">Admin</a>
+                <a href="login.html" class="active">Login</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Login Form Section -->
+    <main class="section">
+        <h1>Login</h1>
+        <p>Please enter your credentials to access your account.</p>
+
+        <form id="loginForm" class="form-container">
+            <input type="email" id="email" placeholder="Email Address" required />
+            <input type="password" id="password" placeholder="Password" required />
+            <button type="submit" class="btn">Login</button>
+        </form>
+
+        <p id="loginStatus" class="status-message"></p>
+    </main>
+
+    <script src="js/login.js"></script>
+</body>
+</html>
